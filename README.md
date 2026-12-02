@@ -19,5 +19,5 @@ Engenheiro de Computação (UFAM) com foco em **Applied AI**, **Sistemas Agênti
 
 #### Contato
 
-* **LinkedIn:** [linkedin.com/in/paulo-vitor-castro-freitas](https://www.linkedin.com)
+* **LinkedIn:** [linkedin.com/in/paulo-f-906622123](https://www.linkedin.com/in/paulo-f-906622123)
 * **Publicação:** *Detecting Parkinson Disease Features with Walking Activity Data* (SIPAIM / SPIE, DOI: `10.1117/12.2670234`)
